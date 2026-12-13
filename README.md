@@ -27,6 +27,7 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 - Playlisty: wybierasz, które filmy pobrać
 - Wycinanie fragmentu, okładka i tagi, napisy w wybranych językach
 - Tryb najlepszej zgodności (H.264/AAC) i wyrównanie głośności do -14 LUFS
+- Teksty piosenek: zapisywane w pliku i jako .lrc, więc odtwarzacz muzyki pokaże je przy utworze
 - Wzór nazwy pliku, limit prędkości i harmonogram pobierania
 - Powiadomienia Windows po zakończeniu pobierania
 - Minimalistyczny wygląd z własnymi ikonami i efektem Mica; motyw jasny, ciemny, granatowy lub OLED
