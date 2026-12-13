@@ -10,7 +10,7 @@ Windows 10 (1809+) lub Windows 11, 64-bit. Instalacja dla bieżącego użytkowni
 
 ## Narzędzia i sesja YouTube
 
-Przy starcie aplikacja sprawdza zainstalowane narzędzia. Po kliknięciu **Pobierz brakujące narzędzia** pobiera yt-dlp z GitHuba oraz FFmpeg i ffprobe z Gyan.dev, zależnie od tego, czego brakuje. yt-dlp może aktualizować się przy uruchomieniu oraz podczas pracy w tle, gdy nic się nie pobiera i od ostatniej próby minęło 20 godzin. [Wydania yt-dlp](https://github.com/yt-dlp/yt-dlp/releases/latest) · [FFmpeg Release Essentials](https://www.gyan.dev/ffmpeg/builds/)
+Przy starcie aplikacja sprawdza zainstalowane narzędzia. Po kliknięciu **Pobierz brakujące narzędzia** pobiera yt-dlp i Deno z GitHuba oraz FFmpeg i ffprobe z Gyan.dev, zależnie od tego, czego brakuje, i sprawdza ich sumy SHA-256. Deno to środowisko JavaScript, którego yt-dlp potrzebuje do pełnej obsługi YouTube; jeśli go brakuje, aplikacja pobiera je sama. yt-dlp i Deno mogą aktualizować się przy uruchomieniu oraz podczas pracy w tle, gdy nic się nie pobiera i od ostatniej próby minęło 20 godzin. [Wydania yt-dlp](https://github.com/yt-dlp/yt-dlp/releases/latest) · [FFmpeg Release Essentials](https://www.gyan.dev/ffmpeg/builds/)
 
 Możesz też zainstalować FFmpeg samodzielnie poleceniem `winget install --id yt-dlp.FFmpeg --exact --source winget`. Jeżeli WinGet wyświetli warunki, przeczytaj je i zdecyduj, czy chcesz kontynuować. [Pomoc WinGet](https://learn.microsoft.com/pl-pl/windows/package-manager/winget/install)
 
@@ -25,7 +25,9 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 - Wideo (MP4, MKV, WebM, do 4K) i dźwięk (MP3, M4A, Opus, FLAC, WAV)
 - Kolejka pobrań: wiele linków naraz, kilka pobrań jednocześnie
 - Playlisty: wybierasz, które filmy pobrać
-- Wycinanie fragmentu, okładka i tagi, napisy
+- Wycinanie fragmentu, okładka i tagi, napisy w wybranych językach
+- Tryb najlepszej zgodności (H.264/AAC) i wyrównanie głośności do -14 LUFS
+- Wzór nazwy pliku, limit prędkości i harmonogram pobierania
 - Powiadomienia Windows po zakończeniu pobierania
 - Minimalistyczny wygląd z własnymi ikonami i efektem Mica; motyw jasny, ciemny, granatowy lub OLED
 - Autostart z Windows – aplikacja czeka w tle obok zegara (można wyłączyć w Ustawieniach)
@@ -41,7 +43,7 @@ A Windows app for downloading YouTube videos and music.
 
 The installer includes .NET and WPF. License texts and component versions are available in **Settings → App → Third-party licenses and notices**, in the Start menu and in the installation folder under `licenses`.
 
-The app checks for installed tools at startup. Select **Download missing tools** to get yt-dlp from its official GitHub Releases and FFmpeg and ffprobe from Gyan.dev as needed. yt-dlp can update at startup, and while the app stays open with no active download, once 20 hours have passed since the last attempt. To choose WinGet yourself, run `winget install --id yt-dlp.FFmpeg --exact --source winget` and review any terms before accepting or declining. [yt-dlp releases](https://github.com/yt-dlp/yt-dlp/releases/latest) · [FFmpeg Release Essentials](https://www.gyan.dev/ffmpeg/builds/) · [WinGet license agreements](https://learn.microsoft.com/en-us/windows/package-manager/winget/install#license-agreements)
+The app checks for installed tools at startup. Select **Download missing tools** to get yt-dlp and Deno from their official GitHub Releases and FFmpeg and ffprobe from Gyan.dev as needed; each download is checked against its SHA-256 checksum. Deno is the JavaScript runtime that yt-dlp needs for full YouTube support, and the app installs it on its own when it is missing. yt-dlp and Deno can update at startup, and while the app stays open with no active download, once 20 hours have passed since the last attempt. To choose WinGet yourself, run `winget install --id yt-dlp.FFmpeg --exact --source winget` and review any terms before accepting or declining. [yt-dlp releases](https://github.com/yt-dlp/yt-dlp/releases/latest) · [FFmpeg Release Essentials](https://www.gyan.dev/ffmpeg/builds/) · [WinGet license agreements](https://learn.microsoft.com/en-us/windows/package-manager/winget/install#license-agreements)
 
 yt-dlp uses a selected browser session or cookies file for search, previews, playlist loading and downloads. Select **No sign-in** to turn off session access. Download when YouTube permits it, you have the required permission, or applicable law permits it. [YouTube Terms of Service](https://www.youtube.com/t/terms?hl=en)
 
