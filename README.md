@@ -28,9 +28,10 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 - Wycinanie fragmentu, okładka i tagi, napisy w wybranych językach
 - Tryb najlepszej zgodności (H.264/AAC) i wyrównanie głośności do -14 LUFS
 - Teksty piosenek: zapisywane w pliku i jako .lrc, więc odtwarzacz muzyki pokaże je przy utworze
+- Wycinanie reklam sponsorów z filmów (SponsorBlock, opcjonalnie)
 - Wzór nazwy pliku, limit prędkości i harmonogram pobierania
 - Powiadomienia Windows po zakończeniu pobierania
-- Minimalistyczny wygląd z własnymi ikonami i efektem Mica; motyw jasny, ciemny, granatowy lub OLED
+- Minimalistyczny wygląd z własnymi ikonami i efektem Mica; 12 motywów i wybór koloru akcentu
 - Autostart z Windows – aplikacja czeka w tle obok zegara (można wyłączyć w Ustawieniach)
 - Polski i angielski
 
