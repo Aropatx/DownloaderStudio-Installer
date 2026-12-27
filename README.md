@@ -25,6 +25,10 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 - Wideo (MP4, MKV, WebM, do 4K) i dźwięk (MP3, M4A, Opus, FLAC, WAV)
 - Kolejka pobrań: wiele linków naraz, kilka pobrań jednocześnie
 - Playlisty: wybierasz, które filmy pobrać
+- Wyszukiwanie po tytule z listą wyników do wyboru
+- Odtwarzacz muzyki z tekstem piosenki przesuwanym razem z utworem
+- Ulubione, zapis dźwięku z filmu jako MP3, statystyki i odznaki
+- Wstrzymywanie kolejki i akcja po jej zakończeniu: folder, uśpienie lub wyłączenie komputera
 - Wycinanie fragmentu, okładka i tagi, napisy w wybranych językach
 - Tryb najlepszej zgodności (H.264/AAC) i wyrównanie głośności do -14 LUFS
 - Teksty piosenek: zapisywane w pliku i jako .lrc, więc odtwarzacz muzyki pokaże je przy utworze
