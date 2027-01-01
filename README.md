@@ -12,6 +12,12 @@ Windows 10 (1809+) lub Windows 11, 64-bit. Instalacja dla bieżącego użytkowni
 
 Otwórz film na YouTube i naciśnij **Ctrl + Shift + Y**. W nakładce wybierz film MP4 lub dźwięk MP3. Aplikacja może działać w tle obok zegara. Gdy przeglądarka nie udostępnia adresu, wklej link. Skrót zmienisz lub wyłączysz w **Ustawienia → Aplikacja → Nakładka YouTube**.
 
+## Konwerter i biblioteka
+
+Przeciągnij pliki lub folder do **Konwertera**. FFmpeg lokalnie zapisze nowe pliki MP3, M4A, Opus, FLAC, WAV, MP4, MKV lub WebM. Możesz wyciąć fragment, połączyć 2–20 nagrań, usunąć dźwięk lub zmienić jakość, rozdzielczość i liczbę klatek.
+
+Aby dodać nagrania bez kopiowania, przeciągnij je do **Biblioteki**. Wyszukuj po nazwie pliku lub folderu, sortuj według rozmiaru i filtruj według pochodzenia. Użyj **⋯ → Dodaj do konwertera**, aby utworzyć kopię w innym formacie.
+
 ## Prywatność i eksport
 
 W **Ustawienia → Prywatność i bezpieczeństwo** wybierzesz opcje schowka, autostartu, skrótu i pobierania narzędzi. Wykrywanie linków w schowku i autostart są wyłączone przy nowej instalacji. W bibliotece otwórz menu filmu, aby utworzyć kopię MP4 (H.264) lub zapisać ścieżkę audio jako MP3. Oryginał pozostaje na dysku.
@@ -56,6 +62,10 @@ A Windows app for downloading YouTube videos and music.
 While Downloader Studio is running, press **Ctrl + Shift + Y** on a YouTube video and choose MP4 video or MP3 audio. If the browser does not share the address, paste the link in the overlay. Change or disable the shortcut in **Settings → App → YouTube overlay**.
 
 **[⬇ Download the latest installer](https://github.com/Aropatx/DownloaderStudio-Installer/releases/latest/download/DownloaderStudio-Setup.exe)**. Requires 64-bit Windows 10 (1809+) or Windows 11. No admin rights needed.
+
+Drop files or a folder into **Converter**. FFmpeg creates new MP3, M4A, Opus, FLAC, WAV, MP4, MKV or WebM files locally. Trim a clip, join 2–20 recordings, remove audio or adjust quality, resolution and frame rate.
+
+Drop recordings into **Library** to import them without copying. Search by file or folder name, sort by size and filter by source. Choose **⋯ → Add to converter** to create a copy in a different format.
 
 In **Settings → Privacy and security**, choose how clipboard detection, startup, the overlay shortcut and tool updates work. Clipboard detection and startup with Windows are off on fresh installs. Use a video's library menu to export an MP4 (H.264) or MP3 copy without overwriting the original.
 
