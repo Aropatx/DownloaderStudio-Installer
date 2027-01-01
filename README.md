@@ -8,9 +8,19 @@ Aplikacja Windows do pobierania filmów i muzyki z YouTube.
 
 Windows 10 (1809+) lub Windows 11, 64-bit. Instalacja dla bieżącego użytkownika, bez uprawnień administratora. Instalator zawiera środowisko .NET 10 LTS i WPF. Licencje i informacje o wersjach znajdziesz w **Ustawienia → Aplikacja → Licencje i komponenty zewnętrzne**, w menu Start oraz w folderze `licenses` w katalogu instalacji.
 
+## Nowości w 7.0.0
+
+- **Start** pokazuje ostatnio dodane nagrania i skróty do głównych funkcji. Odświeżyliśmy nawigację, karty oraz przyciski w całym programie.
+- W **Bibliotece** przełączaj listę i kafelki. Miniatury filmów i okładki pochodzą z Windows, jeśli są dostępne. Zaznacz wiele plików i przekaż je do konwertera.
+- **Duplikaty** wyszukuje identyczne pliki na podstawie rozmiaru i SHA-256. Program niczego automatycznie nie usuwa. W **Folderach** możesz włączyć sprawdzanie wybranych folderów i podfolderów co 30 sekund, gdy aplikacja działa.
+- **Zadania** łączą w jednym widoku kolejkę pobierania i konwersje. Wstrzymanie kolejki pozwala dokończyć bieżące pliki. **Zatrzymaj wszystko** anuluje aktywne pobieranie i konwersję wsadową. Po ponownym uruchomieniu sprawdź przywróconą listę i kliknij **Konwertuj**. Przerwany plik koduje się od początku.
+- **Konwerter** ma pięć profili dla telefonu, wysokiej jakości, małego pliku, MP3 i FLAC. Przy łączeniu filmów z ffprobe program uzupełni brakującą ścieżkę audio ciszą, jeśli zna czas klipu.
+- Nakładka **Ctrl + Shift + Y** zapamiętuje profile jakości i formatu oraz informuje o materiale w bibliotece. Możesz wybrać folder dla danego pobrania.
+- **Migracja** przenosi wpisy i ulubione do SQLite. Zmiana ustawień nie wymaga przepisywania całej biblioteki. Program tworzy kopię poprzedniego pliku przy migracji i okresowo kopiuje bazę. Kopie zawierają historię i ścieżki, bez samych nagrań. Chroń pliki `library.json.pre7` i `library.json.sqlite.bak` w `%LOCALAPPDATA%\YouTubeDownloader`.
+
 ## Szybkie pobieranie w przeglądarce
 
-Otwórz film na YouTube i naciśnij **Ctrl + Shift + Y**. W nakładce wybierz film MP4 lub dźwięk MP3. Aplikacja może działać w tle obok zegara. Gdy przeglądarka nie udostępnia adresu, wklej link. Skrót zmienisz lub wyłączysz w **Ustawienia → Aplikacja → Nakładka YouTube**.
+Otwórz film na YouTube i naciśnij **Ctrl + Shift + Y**. W nakładce wybierz profil filmu lub dźwięku. Aplikacja może działać w tle obok zegara. Gdy przeglądarka nie udostępnia adresu, wklej link. Skrót zmienisz lub wyłączysz w **Ustawienia → Aplikacja → Nakładka YouTube**.
 
 ## Konwerter i biblioteka
 
@@ -59,7 +69,17 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 
 A Windows app for downloading YouTube videos and music.
 
-While Downloader Studio is running, press **Ctrl + Shift + Y** on a YouTube video and choose MP4 video or MP3 audio. If the browser does not share the address, paste the link in the overlay. Change or disable the shortcut in **Settings → App → YouTube overlay**.
+## New in 7.0.0
+
+- **Home** shows recently added media and shortcuts. Navigation, cards and controls have a new look throughout the app.
+- Switch between list and tile views in **Library**. Windows provides video thumbnails and album covers when available. Select multiple files and send them to Converter.
+- **Duplicates** compares size and SHA-256 without deleting files. Use **Folders** to check selected folders and subfolders every 30 seconds while the app runs.
+- **Tasks** brings downloads and conversions together. Pausing lets current files finish. Stopping all jobs cancels active downloads and batch conversion. Review restored jobs and click **Convert** to continue. An interrupted file starts again from the beginning.
+- **Converter** adds phone, high-quality, small file, MP3 and FLAC presets. When joining videos, missing soundtracks are filled with silence if ffprobe can determine the clip duration.
+- The **Ctrl + Shift + Y** overlay remembers format and quality presets, indicates existing library items and supports a per-download destination.
+- **Migration** moves library entries and favourites to SQLite. Changing settings no longer rewrites the catalog. The app backs up the old file during migration and periodically copies the database. Backups include history and paths. Protect `library.json.pre7` and `library.json.sqlite.bak` under `%LOCALAPPDATA%\YouTubeDownloader`. Keep separate backups of your media.
+
+While Downloader Studio is running, press **Ctrl + Shift + Y** on a YouTube video and choose a video or audio preset. If the browser does not share the address, paste the link in the overlay. Change or disable the shortcut in **Settings → App → YouTube overlay**.
 
 **[⬇ Download the latest installer](https://github.com/Aropatx/DownloaderStudio-Installer/releases/latest/download/DownloaderStudio-Setup.exe)**. Requires 64-bit Windows 10 (1809+) or Windows 11. No admin rights needed.
 
