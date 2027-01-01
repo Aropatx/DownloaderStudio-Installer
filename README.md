@@ -8,6 +8,16 @@ Aplikacja Windows do pobierania filmów i muzyki z YouTube.
 
 Windows 10 (1809+) lub Windows 11, 64-bit. Instalacja dla bieżącego użytkownika, bez uprawnień administratora. Instalator zawiera środowisko .NET 10 LTS i WPF. Licencje i informacje o wersjach znajdziesz w **Ustawienia → Aplikacja → Licencje i komponenty zewnętrzne**, w menu Start oraz w folderze `licenses` w katalogu instalacji.
 
+## Nowości w 7.1.0
+
+- **Filmy** możesz teraz oglądać w bibliotece, na pełnym ekranie (F11) lub w trybie obrazu w obrazie (PiP). Wznów oglądanie ze strony Start, zmień prędkość lub dodaj napisy SRT/VTT. Obsługa formatów zależy od kodeków Windows.
+- **Muzyka** zyskała powtarzanie utworu, okładki i sterowanie z panelu multimediów Windows. Korektor z 10 pasmami i wizualizacja dźwięku wymagają FFmpeg i ffprobe.
+- **Konwerter** pozwala zaznaczyć fragment na osi czasu, oszacować rozmiar i ustawić limit MB dla filmu. Po konwersji program sprawdza rozmiar i zachowuje oryginał. Jeśli limit jest zbyt niski, wyświetli komunikat. W ustawieniach wybierz **Sprawdź GPU**, aby przetestować sprzętowe kodowanie H.264.
+- **Biblioteka** pokazuje postęp oglądania, szczegóły pliku oraz czas i rozdzielczość na kafelkach, gdy są dostępne. Sprawdzisz też, ile miejsca zajmują nagrania i które pliki są największe.
+- **Tryb gracza** włączysz ręcznie w ustawieniach. Ogranicza nowe pobrania do jednego naraz i 2 MB/s, wycisza powiadomienia pobierania i zmniejsza obciążenie procesora podczas konwersji.
+- Zwiń pasek boczny, przypisz skróty i przenieś wybrane ustawienia przez plik JSON bez historii i danych logowania. Po instalacji możesz włączyć dodawanie plików do konwertera z menu Eksploratora Windows. Listę zmian znajdziesz w sekcji **Co nowego?**
+- **Wydajność** poprawiliśmy przez ograniczenie pamięci podręcznej miniatur, odczyt metadanych widocznych kafelków w tle i uproszczenie przełączania utworów w dużych bibliotekach. Program sprząta własne nieużywane pliki tymczasowe starsze niż 48 godzin.
+
 ## Nowości w 7.0.0
 
 - **Start** pokazuje ostatnio dodane nagrania i skróty do głównych funkcji. Odświeżyliśmy nawigację, karty oraz przyciski w całym programie.
@@ -68,6 +78,16 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 # Downloader Studio (English)
 
 A Windows app for downloading YouTube videos and music.
+
+## New in 7.1.0
+
+- **Video** playback now supports full screen (F11), picture in picture, adjustable speed and SRT/VTT subtitles. Resume watching from Home. Format support depends on installed Windows codecs.
+- **Music** adds repeat track, cover art and Windows media controls. The 10-band equalizer and audio visualizer require FFmpeg and ffprobe.
+- **Converter** lets you select a section on a timeline, estimate the output size and set a video size limit in MB. The app checks the final size, keeps the original and reports when a limit is too low. Use the GPU check in Settings to test hardware H.264 encoding.
+- **Library** shows playback progress, file details, and duration and resolution on tiles when available. Check disk usage and find your largest media files.
+- Enable **Gaming mode** manually in Settings to limit new downloads to one at a time and 2 MB/s, silence download notifications and reduce CPU usage during conversion.
+- Collapse the sidebar, customize shortcuts and transfer selected settings via JSON without history or sign-in data. After installation, you can enable a Windows Explorer menu command to send files to Converter. Reopen the release highlights from Settings.
+- **Performance** improvements include a bounded thumbnail cache, background metadata checks for visible tiles and faster track switching in large libraries. The app cleans up its own unused temporary files older than 48 hours.
 
 ## New in 7.0.0
 
