@@ -8,6 +8,16 @@ Aplikacja Windows do pobierania filmów i muzyki z YouTube.
 
 Windows 10 (1809+) lub Windows 11, 64-bit. Instalacja dla bieżącego użytkownika, bez uprawnień administratora. Instalator zawiera środowisko .NET 10 LTS i WPF. Licencje i informacje o wersjach znajdziesz w **Ustawienia → Aplikacja → Licencje i komponenty zewnętrzne**, w menu Start oraz w folderze `licenses` w katalogu instalacji.
 
+## Nowości w 7.2.0
+
+- **Ctrl + K** wyszukuje polecenia i ustawienia. W sekcji **Personalizacja** zmienisz układ menu, rozmiar kafelków i sekcje strony Start. Możesz ograniczyć animacje lub włączyć kompaktowy interfejs.
+- W **Konwerterze** otwórz **Edytor**, aby ustawić osobne profile dla filmów. Obracaj, odbijaj, kadruj, zmieniaj tempo, eksportuj GIF-y i dodawaj napisy. Dla kilku fragmentów wpisz np. `00:05-00:12; 00:25-00:40`. COPY zapisuje MKV bez kodowania z dokładnością do klatek kluczowych. Edytor zastępuje ustawienia główne dla wybranych filmów. Rozmiary kolejki są orientacyjne.
+- W odtwarzaczu filmu wybierz **•••**. Znajdziesz tam zakładki, rozdziały, zapis klatki i ustawienia napisów. Zmiana ścieżki audio korzysta z tymczasowej kopii MP4 i wymaga zgodnego obrazu oraz miejsca na dysku. Postęp jest zapisywany co 10 sekund. PiP pamięta położenie i rozmiar.
+- **Biblioteka +** oferuje historię, filtry techniczne, grupy duplikatów, odnajdywanie brakujących plików po nazwie i zmianę nazw z podglądem. Edycja tagów i okładek tworzy kopie. Podgląd po najechaniu na kafelek włączysz w personalizacji.
+- **Reguły** są domyślnie wyłączone. Wybierz monitorowany folder, aby tworzyć kopie MP3 z WAV, MP4 z filmów lub kompresować materiały powyżej 500 MB. Opcjonalny folder wyników dotyczy także ręcznej konwersji. Tryb oszczędny można powiązać z baterią lub nazwą procesu gry.
+- Kolejka pamięta pauzę po restarcie i obsługuje przeciąganie oczekujących zadań. Dodaliśmy centrum błędów pobierania, ponowienia sieciowe oraz dodatkowe informacje o filmie w nakładce. Automatyczne wyłączenie po nieudanym pobraniu jest domyślnie blokowane.
+- Program wczytuje bazę w tle podczas inicjalizacji, przechowuje metadane w SQLite i śledzi zmiany folderów z kontrolnym skanem co 10 minut. Funkcje multimedialne wymagają odpowiednich kodeków Windows, FFmpeg i ffprobe.
+
 ## Nowości w 7.1.0
 
 - **Filmy** możesz teraz oglądać w bibliotece, na pełnym ekranie (F11) lub w trybie obrazu w obrazie (PiP). Wznów oglądanie ze strony Start, zmień prędkość lub dodaj napisy SRT/VTT. Obsługa formatów zależy od kodeków Windows.
@@ -78,6 +88,16 @@ Aplikacja sprawdza dostępność nowych wersji i pokazuje przycisk **Zaktualizuj
 # Downloader Studio (English)
 
 A Windows app for downloading YouTube videos and music.
+
+## New in 7.2.0
+
+- Press **Ctrl + K** to search commands and settings. Customize navigation, tiles, Home sections, UI density and page animations.
+- In **Converter → Editor**, assign individual profiles, rotate, flip, crop, change speed, create GIFs and add subtitles. Export several clips with `00:05-00:12; 00:25-00:40`. COPY remuxes to MKV with keyframe cuts. Editor settings override the main options for selected videos. Queue size estimates are approximate.
+- Open **•••** during video playback for bookmarks, chapters, frame capture and subtitle controls. Audio track selection requires a compatible video stream and disk space for a temporary MP4. Playback progress saves every 10 seconds. PiP remembers its position and size.
+- **Library +** adds playback history, technical filters, duplicate groups, file relinking by name and batch rename previews. Tag and cover edits save copies. Enable hover previews in personalization.
+- **Rules** are off by default. Choose a watched folder for WAV to MP3, video to MP4 and compression of videos over 500 MB. The optional destination applies to manual conversions too. Trigger resource limits on battery or while a named game is running.
+- The queue remembers pause across restarts. Drag pending downloads to reorder them. Review download failures in the error center. Network retries, richer overlay previews and a default shutdown guard after failed downloads are included.
+- The catalog loads in the background during initialization. SQLite stores media metadata. Folder monitoring uses change events and a ten-minute fallback scan. Media features depend on compatible Windows codecs, FFmpeg and ffprobe.
 
 ## New in 7.1.0
 
